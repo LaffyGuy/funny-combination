@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Funny Combination</string>
+    <string name="watch_carefully">Watch carefully!</string>
+    <string name="your_turn">Your turn!</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="new_high_score">NEW HIGH SCORE!</string>
+    <string name="play_again">Грати знову</string>
+    <string name="main_menu">Головне меню</string>
+    <string name="no_records_yet_start_playing">No records yet. Start playing!</string>
+    <string name="date">DATE</string>
+    <string name="score">SCORE</string>
+    <string name="menu">Menu</string>
+    <string name="high_score">High Score</string>
+    <string name="play">Грати</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="exit">Вихід</string>
+    <string name="privacy_policy_placeholder">Privacy Policy Placeholder</string>
+    <string name="funny_combination">Funny Combination</string>
+</resources>
